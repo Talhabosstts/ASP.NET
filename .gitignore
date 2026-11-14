@@ -1,0 +1,41 @@
+﻿
+.vs/
+bin/
+obj/
+```
+
+## Step 2: Git cache clean karein
+
+Git Bash mein ye command run karein:
+
+```bash
+git rm -r --cached .vs
+```
+
+Agar message aaye ke pathspec match nahi hua, to koi problem nahi.
+
+## Step 3: Dobara files add karein
+
+```bash
+git add .
+```
+
+## Step 4: Commit karein
+
+```bash
+git commit -m "Initial project upload"
+```
+
+## Step 5: GitHub par push karein
+
+```bash
+git push -u origin main
+```
+
+<badge color="success">Important</badge>
+
+`.vs`, `bin` aur `obj` folders ko GitHub par upload nahi karna chahiye.
+
+**Note:** Agar `.vs` folder abhi Visual Studio use kar raha hai, to Visual Studio close karke bhi commands run kar sakte hain.
+
+Aapka project ab GitHub par upload ho jana chahiye.
